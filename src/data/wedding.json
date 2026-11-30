@@ -6,14 +6,14 @@
       "fullName": "Jony",
       "title": "The Groom",
       "bio": "Son of their loving families",
-      "photo": "/wedding.invitation/assets/couple/groom-cream-suit.png"
+      "photo": "/wedding.invitation/assets/couple/groom-navy-sherwani.jpg"
     },
     "bride": {
       "firstName": "Sunny",
       "fullName": "Sunny",
       "title": "The Bride",
       "bio": "Daughter of their loving families",
-      "photo": "/wedding.invitation/assets/couple/bride-pink-saree.png"
+      "photo": "/wedding.invitation/assets/couple/bride-lavender-gown.jpg"
     }
   },
   "monogram": "J & S",
@@ -55,13 +55,13 @@
   ],
   "gallery": [
     {
-      "url": "/wedding.invitation/assets/couple/groom-cream-suit.png",
+      "url": "/wedding.invitation/assets/couple/groom-navy-sherwani.jpg",
       "title": "Jony",
       "caption": "",
       "alt": "Jony"
     },
     {
-      "url": "/wedding.invitation/assets/couple/bride-pink-saree.png",
+      "url": "/wedding.invitation/assets/couple/bride-lavender-gown.jpg",
       "title": "Sunny",
       "caption": "",
       "alt": "Sunny"
