@@ -65,7 +65,7 @@ body {
   line-height: 1.7;
   overflow: visible;
   overflow-x: clip;
-  touch-action: pan-y;
+  touch-action: auto;
   overscroll-behavior-y: auto;
   background-image: 
     radial-gradient(circle at 10% 20%, rgba(233, 199, 195, 0.15) 0%, transparent 40%),
@@ -75,7 +75,7 @@ body {
 html.scroll-locked,
 body.scroll-locked {
   overflow: hidden !important;
-  touch-action: none !important;
+  touch-action: pan-x pan-y !important;
 }
 
 /* Typography Utility Classes */
