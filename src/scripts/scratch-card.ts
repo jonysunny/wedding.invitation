@@ -405,8 +405,8 @@ export function initScratchCard() {
     }
     const percentCleared = 1 - solidPixels / totalHeartPixels;
 
-    // Trigger reveal when user has scratched 40% of the heart
-    if (percentCleared >= 0.40) {
+    // Trigger reveal when user has scratched 15% of the heart
+    if (percentCleared >= 0.15) {
       completeReveal(false);
     }
   }
