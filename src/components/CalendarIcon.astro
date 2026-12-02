@@ -1,0 +1,54 @@
+---
+interface Props {
+  date: string;
+}
+
+const { date } = Astro.props;
+
+function getCalendarBadge(dateStr: string): { month: string; day: string } {
+  const match = dateStr.match(/(\d{1,2})\s+([A-Za-z]+)/);
+  if (match) {
+    return {
+      day: match[1],
+      month: match[2].slice(0, 3).toUpperCase(),
+    };
+  }
+  return { month: "DEC", day: "29" };
+}
+
+const { month, day } = getCalendarBadge(date);
+---
+
+<svg
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  style="display: inline-block; vertical-align: middle;"
+  aria-hidden="true"
+>
+  <rect x="2" y="3.5" width="20" height="18.5" rx="3.5" fill="#FFFDF9" stroke="#73558D" stroke-width="1.4" />
+  <path d="M2 7C2 5.067 3.567 3.5 5.5 3.5H18.5C20.433 3.5 22 5.067 22 7V9.8H2V7Z" fill="#73558D" />
+  <line x1="7.5" y1="1.8" x2="7.5" y2="5" stroke="#5E4176" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="16.5" y1="1.8" x2="16.5" y2="5" stroke="#5E4176" stroke-width="1.6" stroke-linecap="round" />
+  <text
+    x="12"
+    y="8.4"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-family="sans-serif"
+    font-size="4.8"
+    font-weight="700"
+    letter-spacing="0.4"
+  >{month}</text>
+  <text
+    x="12"
+    y="18.2"
+    text-anchor="middle"
+    fill="#4A3260"
+    font-family="sans-serif"
+    font-size="9.5"
+    font-weight="700"
+  >{day}</text>
+</svg>

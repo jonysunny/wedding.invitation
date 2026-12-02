@@ -1,4 +1,6 @@
 ---
+import CalendarIcon from './CalendarIcon.astro';
+
 interface WeddingEvent {
   id: string;
   name?: string;
@@ -62,7 +64,9 @@ const receptionEvent = events.find((e) => e.id === "reception-dinner") || events
 
           <div class="event-details-list">
             <div class="event-detail-row">
-              <span class="detail-icon" aria-hidden="true">📅</span>
+              <span class="detail-icon" aria-hidden="true">
+                <CalendarIcon date={ceremonyEvent.date} />
+              </span>
               <div class="detail-text">
                 <span class="detail-label">Date</span>
                 <strong class="detail-value">{ceremonyEvent.date}</strong>
@@ -148,7 +152,9 @@ const receptionEvent = events.find((e) => e.id === "reception-dinner") || events
 
           <div class="event-details-list">
             <div class="event-detail-row">
-              <span class="detail-icon" aria-hidden="true">📅</span>
+              <span class="detail-icon" aria-hidden="true">
+                <CalendarIcon date={receptionEvent.date} />
+              </span>
               <div class="detail-text">
                 <span class="detail-label">Date</span>
                 <strong class="detail-value">{receptionEvent.date}</strong>
